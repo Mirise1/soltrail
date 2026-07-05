@@ -1,0 +1,43 @@
+[project]
+name = "soltrail"
+version = "0.1.0"
+description = "Find historical native SOL transfers near a USD target using Bitquery indexed data."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Mirise"}]
+keywords = ["solana", "bitquery", "blockchain", "transfers", "forensics", "cli"]
+dependencies = []
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Utilities",
+]
+license = "MIT" 
+
+[project.urls]
+Homepage = "https://github.com/Mirise1/soltrail"
+Repository = "https://github.com/Mirise1/soltrail"
+Issues = "https://github.com/Mirise1/soltrail/issues"
+
+[project.scripts]
+soltrail = "scan_solana_bitquery:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["scan_solana_bitquery"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
